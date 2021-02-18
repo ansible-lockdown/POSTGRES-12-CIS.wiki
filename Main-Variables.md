@@ -107,7 +107,7 @@ pgs12cis_rule_8_4: true
 
 #### pgs12cis_config_file_get is the location of the postgresql.config file.<br>This is gathered from a prelim task 
 `pgs12cis_config_file: "{{ pgs12cis_config_file_get.stdout }}"`
-##### pgs12cis_hba_config_file is the location of the pg_hba.conf file.<br>This is gathered from a prelim task
+#### pgs12cis_hba_config_file is the location of the pg_hba.conf file.<br>This is gathered from a prelim task
 `pgs12cis_hba_config_file: "{{ pgs12cis_hba_config_file_get.stdout }}"`
 
 #### Vars for enabling FIPS 140-2, control(s) 6.7
