@@ -5,6 +5,9 @@ As the end user you should only need to adjust the variables found within the de
 #### Adjusts role to run in a non-privileged container
 `pgs12cis_system_is_container: false`
 
+#### pgs12cis_install_postgresql this is a toggle to have this role do a generic install of PostgreSQL.<br>It is recommended that you perform the install and setup on your own and then run this role
+pgs12cis_install_postgresql: false
+
 #### Enable/Disable full sections toggle<br>Set to true will run that section, set to false will skip section
 ````
 pgs12cis_section1: true
